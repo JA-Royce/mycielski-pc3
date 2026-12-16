@@ -1,0 +1,21 @@
+name = "mycielski"
+defaultTargets = ["Paper"]
+moreLeanArgs = ["-DwarningAsError=true", "-s65536", "-DElab.async=false"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Mycielski"
+srcDir = "Lean"
+roots = ["Audit207", "Audit208", "Audit209", "Audit210", "AuditPC", "Base209", "Boxes209", "Bridge209", "Bridge211", "Cancel210", "ColorPair207", "Column209", "Correction210", "Criterion210", "Cubic210", "Cycle211", "Family210", "Five210", "Four209", "Grid210", "Height210", "Layers210", "Lift210", "Local210", "Lower209", "Moments209", "Move210", "Next212", "PC208", "PairCNF207", "Parity212", "Pin209", "Projection205", "Quartic208", "Raise210", "Raw209", "Residual208", "Results212", "Seed210", "Steps212", "Tight208", "Transfer209", "Transfer210", "Upper209", "Upper211", "Walk210", "Weight209", "Winding208", "PEqualNP.Defs.ProofComplexityPC3", "MainTheorems"]
+
+
+# Same declarations in two memory-efficient compilation units.
+# Use only one layout in the same Lean session.
+[[lean_lib]]
+name = "Paper"
+srcDir = "Batches"
+roots = ["VerifyPC", "VerifySTD"]
