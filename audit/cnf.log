@@ -1,0 +1,3 @@
+UNSAT 214 clauses, 2755 search nodes
+UNSAT 771 clauses, 7135 search nodes
+PASS strict submultiset, 214 single-deletion models, 3 SAT controls

@@ -1,0 +1,54 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
++ c++ -std=c++17 -O3 artifacts/PNP210/check/verify94.cpp -o <temp>/verify94
++ c++ -std=c++17 -O3 artifacts/PNP210/check/verify11.cpp -o <temp>/verify11
++ c++ -std=c++17 -O3 artifacts/PNP210/check/check_trace.cpp -o <temp>/check_trace
++ verify94 artifacts/PNP210/evidence/gm94.basis <temp>/h94.bin
+37 field axioms and 72 edge axioms in span. Columns 850668. Pivots by degree 0 0 72 2593 45532 522073
+1783289 products verified, 24252536 reductions. No constant pivot. PC3 degree 5 excluded.
++ check_trace 9 artifacts/PNP210/evidence/steps9.txt
+GM(9,5) valid refutation. Rows 3607, blocks 276094, variable factors 639528, strict degree 6, final 1.
++ verify11 artifacts/PNP210/evidence/gb11_7.bin <temp>/multiples.bin <temp>/steps.bin
+55 field, 11 apex, 99 remaining edge equations reduce to zero.
+1000 rules; pairs 89356, term additions 500228474
+2000 rules; pairs 112047, term additions 1437335030
+3000 rules; pairs 112047, term additions 1437335030
+4000 rules; pairs 112047, term additions 1437335030
+5000 rules; pairs 112047, term additions 1437335030
+6000 rules; pairs 112047, term additions 1437335030
+7000 rules; pairs 112047, term additions 1437335030
+8000 rules; pairs 112047, term additions 1437335030
+Hint rows 423519
+Rules 8659. All 112047 eligible S-pairs reduced to zero (65849 coprime). Above degree 6: 37372764. Total pairs 37484811.
+Reductions 68424174; nonconstant leading monomials only. GM(11,5): degree 6 excluded.
++ lean -DwarningAsError=true -R artifacts/PNP210/check -c <temp>/Prior210.c artifacts/PNP210/check/Prior210.lean
++ leanc -O3 -o <temp>/Prior210 <temp>/Prior210.c
++ Prior210 artifacts/PNP210/evidence/gm94.basis <temp>/h94.bin
+PASS. Lean GM(9,4): 109 inputs, 1783289 products, no constant pivot. No degree-five refutation.
++ lean -DwarningAsError=true -R artifacts/PNP210/check -c <temp>/Short210.c artifacts/PNP210/check/Short210.lean
++ leanc -O3 -o <temp>/Short210 <temp>/Short210.c
++ Short210 artifacts/PNP210/evidence/steps9.txt
+PASS. Lean GM(9,5). Rows 3607, blocks 276094, strict maximum 6, final 1.
++ lean -DwarningAsError=true -R artifacts/PNP210/check -c <temp>/Addendum210.c artifacts/PNP210/check/Addendum210.lean
++ leanc -O3 -o <temp>/Addendum210 <temp>/Addendum210.c
++ Addendum210 artifacts/PNP210/evidence/gm115.json
+PASS. Lean uncentred GM(11,5) trace. Rows 4287, degree-7 rows 682, final 1.
++ lean -DwarningAsError=true -R artifacts/PNP210/check -c <temp>/Replay210.c artifacts/PNP210/check/Replay210.lean
++ leanc -O3 -o <temp>/Replay210 <temp>/Replay210.c
++ Replay210 artifacts/PNP210/evidence/gb11_7.bin <temp>/multiples.bin <temp>/steps.bin
+Lean replay. Basis 8659, checked multiples 423519
+Inputs verified 165
+Basis rows 1000, pairs 89356, term additions 500229002
+Basis rows 2000, pairs 112047, term additions 1437335558
+Basis rows 3000, pairs 112047, term additions 1437335558
+Basis rows 4000, pairs 112047, term additions 1437335558
+Basis rows 5000, pairs 112047, term additions 1437335558
+Basis rows 6000, pairs 112047, term additions 1437335558
+Basis rows 7000, pairs 112047, term additions 1437335558
+Basis rows 8000, pairs 112047, term additions 1437335558
+PASS. GM(11,5), all 37484811 pairs examined, 112047 lower-degree identities verified.
+NEGATIVE CONTROL OK factor
+NEGATIVE CONTROL OK invalid edge
+NEGATIVE CONTROL OK row end
+NEGATIVE CONTROL OK nonzero residue
+NEGATIVE CONTROL OK nonzero residue
+PASS numbers

@@ -1,0 +1,465 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+DEPENDENCY mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+DEPENDENCY plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+DEPENDENCY LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+DEPENDENCY importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+DEPENDENCY proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+DEPENDENCY aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+DEPENDENCY Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+DEPENDENCY batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+DEPENDENCY Cli 50810f72af7618bee62fe9800dc26e806c188703
+SOURCE pc 38 853e361614b55e96860261feeff8379bdfffe0641a56291c902421d58686a59b
+'PEqualNP.Outside.L_pcx_751' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_752' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_758' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_763' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.oddLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.exactDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Section208.exactDegree (k : ℕ) (hk : 5 ≤ k) (ho : k % 2 = 1) (d : ℕ) :
+  PC3Refutable (color3System (genMycielski k 2)) d ↔ 4 ≤ d
+'PEqualNP.Outside.L_pcx_761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_756' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_753' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_751' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_752' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_753' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_756' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_758' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_763' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.oddLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.exactDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.layered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Winding208.uncolorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quartic208.noDegreeFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Section208.exactDegree (k : ℕ) (hk : 5 ≤ k) (ho : k % 2 = 1) (d : ℕ) :
+  PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 2)) d ↔
+    4 ≤ d
+Section208.layered (k r : ℕ) (hk : 7 ≤ k) (ho : k % 2 = 1) (hr : 3 ≤ r) :
+  (¬∃ c, ∀ (u v : Fin (r * k + 1)), (PEqualNP.ProofComplexity.genMycielski k r).Adj u v → c u ≠ c v) ∧
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) 4
+Research209.extension_iff {V : Type} (F : Set (Research209.P V)) (D d : ℕ) (L : Research209.Test V) :
+  (∃ T, Research209.Kills F D T ∧ ∀ (p : Research209.P V), MvPolynomial.totalDegree p ≤ d → T p = L p) ↔
+    ∀ (p : MvPolynomial V (ZMod 3)), PC3Derivable F D p → p.totalDegree ≤ d → L p = 0
+Research209.all_extend_iff {V : Type} (F : Set (Research209.P V)) (D d : ℕ) :
+  (∀ (L : Research209.Test V),
+      Research209.Kills F d L →
+        ∃ T, Research209.Kills F D T ∧ ∀ (p : Research209.P V), MvPolynomial.totalDegree p ≤ d → T p = L p) ↔
+    ∀ (p : MvPolynomial V (ZMod 3)), PC3Derivable F D p → p.totalDegree ≤ d → PC3Derivable F d p
+Research209.stable_iff {V : Type} (F : Set (Research209.P V)) (D : ℕ) :
+  ¬PC3Refutable F D ↔ ∃ A, Research209.Stable F D A ∧ ∃ L ∈ A, L 1 = 1
+Research209.failsFourToSix (k : ℕ) (hk : 7 ≤ k) (odd : k % 2 = 1) :
+  have F := color3System (genMycielski k 4);
+  ∃ L,
+    Research209.Kills F 4 L ∧
+      L 1 = 1 ∧
+        ¬∃ T,
+            Research209.Kills F 6 T ∧
+              ∀ (p : Research209.P (Fin (4 * k + 1))), MvPolynomial.totalDegree p ≤ 4 → T p = L p
+Research209.Column.gm4 (k : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) : PC3Refutable (color3System (genMycielski k 4)) 6
+Research209.exactFour (lower : ¬PC3Refutable (color3System (genMycielski 9 4)) 5) (k : ℕ) (hk : 9 ≤ k)
+  (odd : k % 2 = 1) :
+  PC3Refutable (color3System (genMycielski k 4)) 6 ∧ ¬PC3Refutable (color3System (genMycielski k 4)) 5
+Research209.six_family (lower : ¬PC3Refutable (color3System (genMycielski 9 4)) 5) (k r : ℕ) (hk : 9 ≤ k)
+  (odd : k % 2 = 1) (hr : 4 ≤ r) : ¬PC3Refutable (color3System (genMycielski k r)) 5
+Research209.pinned94 (lower : ¬PC3Refutable (color3System (genMycielski 9 4)) 5) (a b : Fin (4 * 9 + 1))
+  (α β : Research209.K) (e : (genMycielski 9 4).Adj a b) (ne : α ≠ β) :
+  ¬PC3Refutable
+      (color3System (genMycielski 9 4) ∪ {MvPolynomial.X a - MvPolynomial.C α, MvPolynomial.X b - MvPolynomial.C β}) 4
+PEqualNP.Outside.L_pcx_762 (V : Type) (G : SimpleGraph V) (a b : V) (α β : ZMod 3) (D : ℕ) :
+  G.Adj a b →
+    α ≠ β →
+      PC3Refutable (color3System G ∪ {MvPolynomial.X a - MvPolynomial.C α, MvPolynomial.X b - MvPolynomial.C β}) D →
+        PC3Refutable (color3System G) (D + 1)
+'Research209.extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.all_extend_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.largestStable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.failsFourToSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Column.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Column.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Column.fourWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Column.gm4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Column.gm94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.Pin.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_pcx_762' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.map94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.pinned94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.exactFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Research209.six_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.build (k n d : ℕ) (hk : 3 ≤ k) (hd : 3 ≤ d) :
+  have A := PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k (n + 1));
+  ∃ f, Walk A d k n f ∧ ∀ (i : ℕ), Dv A d (Research209.Column.H (f n i))
+'Sect210.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.vanish {V : Type} {A : Set (Research209.P V)} {d k : ℕ} (odd : k % 2 = 1) (s : ℕ → Research209.P V)
+  (wrap : ∀ (i : ℕ), s (i + k) = s i) (step : ∀ (i : ℕ), PEqualNP.ProofComplexity.PC3Derivable A d (s i + s (i + 1)))
+  (i : ℕ) : PEqualNP.ProofComplexity.PC3Derivable A d (s i)
+'Sect210.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.columnPair {V : Type} {A : Set (Research209.P V)} {d k n : ℕ} {f : ℕ → ℕ → Research209.P V} (h : Walk A d k n f)
+  (hd : 3 ≤ d) (i m : ℕ) (hm : m ≤ n) :
+  Dv A d (W f i m + W f (i + 1) m - L (f (m - 1) (i + 1)) (f m i) - L (f (m - 1) i) (f m (i + 1)))
+'Sect210.columnPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.cubicAll {V : Type} {A : Set (Research209.P V)} {d k n : ℕ} {f : ℕ → ℕ → Research209.P V} (h : Walk A d k n f)
+  (hd : 3 ≤ d) (odd : k % 2 = 1) (top : ∀ (i : ℕ), Dv A d (Research209.Column.H (f n i))) (i : ℕ) : Dv A d (W f i n)
+'Sect210.cubicAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.force5 {V : Type} {A : Set (Research209.P V)} {a b c x y : Research209.P V} (ha : Research209.Column.Low a)
+  (hb : Research209.Column.Low b) (hc : Research209.Column.Low c) (hx : Research209.Column.Low x)
+  (hy : Research209.Column.Low y) (fa : Dv A 7 (Research209.Column.F a)) (fb : Dv A 7 (Research209.Column.F b))
+  (fc : Dv A 7 (Research209.Column.F c)) (ey : Dv A 7 (Research209.Column.H y)) (j : Dv A 7 (J5 a b c x y)) :
+  Dv A 7 (Research209.Column.H b)
+'Sect210.force5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.fiveWalk {V : Type} {A : Set (Research209.P V)} {k : ℕ} {f : ℕ → ℕ → Research209.P V} (h : Walk A 7 k 4 f)
+  (odd : k % 2 = 1) (top : ∀ (i : ℕ), Dv A 7 (Research209.Column.H (f 4 i))) : PEqualNP.ProofComplexity.PC3Refutable A 7
+'Sect210.fiveWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.gm5 (k : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 7
+'Sect210.gm5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.gm115 :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 11 5)) 7
+'Sect210.gm115' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.localUpper :
+  PEqualNP.ProofComplexity.PC3Derivable Grid.localSystem 7 (Research209.Column.H (MvPolynomial.X Grid.I.b))
+'Sect210.Grid.localUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.stableTests : Research209.Stable Grid.localSystem 6 Grid.tests
+'Sect210.Grid.stableTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.witnessKills : Research209.Kills Grid.localSystem 6 Grid.witness
+'Sect210.Grid.witnessKills' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.normWitness : Grid.witness 1 = 1
+'Sect210.Grid.normWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.detects : Grid.witness (Research209.Column.H (MvPolynomial.X Grid.I.b)) ≠ 0
+'Sect210.Grid.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.localLower :
+  ¬PEqualNP.ProofComplexity.PC3Derivable Grid.localSystem 6 (Research209.Column.H (MvPolynomial.X Grid.I.b))
+'Sect210.Grid.localLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.exactLocal :
+  PEqualNP.ProofComplexity.PC3Derivable Grid.localSystem 7 (Research209.Column.H (MvPolynomial.X Grid.I.b)) ∧
+    ¬PEqualNP.ProofComplexity.PC3Derivable Grid.localSystem 6 (Research209.Column.H (MvPolynomial.X Grid.I.b))
+'Sect210.Grid.exactLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.turnUnit {V : Type} {A : Set (Research209.P V)} {d : ℕ} {s t : Research209.P V} (hd : 8 ≤ d)
+  (hs : Research209.Column.Low s) (ht : Research209.Column.Low t) (fs : Dv A d (Research209.Column.F s))
+  (ft : Dv A d (Research209.Column.F t)) : Dv A d (Research209.Column.H (turn s t))
+'Sect210.turnUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.moveEdge {V : Type} {A : Set (Research209.P V)} {d : ℕ} {s w t : Research209.P V} (hd : 9 ≤ d)
+  (hs : Research209.Column.Low s) (ht : Research209.Column.Low t) (hw : Research209.Column.Low w)
+  (ft : Dv A d (Research209.Column.F t)) (fw : Dv A d (Research209.Column.F w))
+  (a : Dv A d (Research209.Column.H (s - w))) (b : Dv A d (Research209.Column.H (t - w))) :
+  Dv A d (edgeSign s w * turn s t + edgeSign w t)
+'Sect210.moveEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.pairRec {V : Type} {A : Set (Research209.P V)} {d k n : ℕ} {f : ℕ → ℕ → Research209.P V} (h : Walk A d k n f)
+  (m i : ℕ) (hm : m ≤ n) (hd : 4 * m + 5 ≤ d) :
+  Dv A d (endpoint f m i (i + 1) * prod f i m + endpoint f m (i + 1) i * prod f (i + 1) m)
+'Sect210.pairRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.walkUpper {V : Type} {A : Set (Research209.P V)} {d k n : ℕ} {f : ℕ → ℕ → Research209.P V} (h : Walk A d k n f)
+  (hd : 4 * n + 5 ≤ d) (odd : k % 2 = 1) (top : ∀ (i : ℕ), Dv A d (Research209.Column.H (f n i))) :
+  PEqualNP.ProofComplexity.PC3Refutable A d
+'Sect210.walkUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.allLayers (k r : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) (hr : 1 ≤ r) :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) (4 * r + 1)
+'Sect210.allLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.raiseIff {V : Type} (x : V) (A : Set (Research209.P V)) (d t : ℕ) (p : Research209.P V) :
+  Dv (shifts x A t) (d + t) (MvPolynomial.X x ^ t * p) ↔ Dv A d p
+'Sect210.raiseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.obstructIff {V : Type} (A : Set (Research209.P V)) (d D : ℕ) :
+  Obstruct A d D ↔
+    ¬PEqualNP.ProofComplexity.PC3Refutable A d ∧ ∃ p, MvPolynomial.totalDegree p ≤ d ∧ Dv A D p ∧ ¬Dv A d p
+'Sect210.obstructIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.modelAll (t : ℕ) (p : Research209.P Grid.I) : p ∈ Grid.sys t → (MvPolynomial.aeval Grid.point) p = 0
+'Sect210.Grid.modelAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.exactRaised (t : ℕ) :
+  (∀ p ∈ Grid.sys t, MvPolynomial.totalDegree p ≤ 3 + t) ∧
+    MvPolynomial.totalDegree (Grid.target t) ≤ 2 + t ∧
+      Dv (Grid.sys t) (7 + t) (Grid.target t) ∧ ¬Dv (Grid.sys t) (6 + t) (Grid.target t)
+'Sect210.Grid.exactRaised' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.gap (t : ℕ) : Obstruct (Grid.sys t) (6 + t) (7 + t)
+'Sect210.Grid.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Grid.everyOrder (n : ℕ) (hn : 6 ≤ n) :
+  ∃ A,
+    (∀ p ∈ A, MvPolynomial.totalDegree p ≤ n - 3) ∧
+      (∀ p ∈ A, (MvPolynomial.aeval Grid.point) p = 0) ∧
+        (∃ L, Normal A n L ∧ Extends A n (n + 1) L) ∧ Obstruct A n (n + 1)
+'Sect210.Grid.everyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.Certificate.sound {V : Type} {A : Set (Research209.P V)} {d : ℕ} (cert : Certificate A d) :
+  ¬PEqualNP.ProofComplexity.PC3Refutable A d
+'Sect210.Certificate.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.specialize {V : Type} {A : Set (Research209.P V)} {d : ℕ} {U : Type} (x : V → Research209.P U)
+  (hx : ∀ (i : V), x i = 0 ∨ ∃ j, x i = MvPolynomial.X j) {p : Research209.P V} (h : Dv A d p) :
+  Dv (⇑(MvPolynomial.aeval x) '' A) d ((MvPolynomial.aeval x) p)
+'Sect210.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.fromCertificate (c : Certificate pinned115 6) :
+  ¬PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 11 5)) 6
+'Sect210.fromCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.map115 (k r : ℕ) (hk : 11 ≤ k) (odd : k % 2 = 1) (hr : 5 ≤ r) :
+  ∃ φ,
+    ∀ (u v : Fin (r * k + 1)),
+      (PEqualNP.ProofComplexity.genMycielski k r).Adj u v → (PEqualNP.ProofComplexity.genMycielski 11 5).Adj (φ u) (φ v)
+'Sect210.map115' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.sevenFamily (c : Certificate pinned115 6) (k r : ℕ) (hk : 11 ≤ k) (odd : k % 2 = 1) (hr : 5 ≤ r) :
+  ¬PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) 6
+'Sect210.sevenFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.exactFive (c : Certificate pinned115 6) (k : ℕ) (hk : 11 ≤ k) (odd : k % 2 = 1) :
+  PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 7 ∧
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 6
+'Sect210.exactFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.exactNine
+  (low :
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 4)) 5)
+  (high :
+    PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 5)) 6) :
+  PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 5)) 6 ∧
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 5)) 5
+'Sect210.exactNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.barrier {V : Type} {A : Set (Research209.P V)} {d D : ℕ} (low : ¬PEqualNP.ProofComplexity.PC3Refutable A d)
+  (high : PEqualNP.ProofComplexity.PC3Refutable A D) : Barrier A d D
+'Sect210.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.fiveToSeven
+  (low :
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 4)) 5)
+  (k : ℕ) (hk : 9 ≤ k) (odd : k % 2 = 1) :
+  Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 5 7
+'Sect210.fiveToSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.sixToSeven (c : Certificate pinned115 6) (k : ℕ) (hk : 11 ≤ k) (odd : k % 2 = 1) :
+  Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 6 7
+'Sect210.sixToSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.allBarriers (c : Certificate pinned115 6) (k r : ℕ) (hk : 11 ≤ k) (odd : k % 2 = 1) (hr : 5 ≤ r) :
+  Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) 6 (4 * r + 1)
+'Sect210.allBarriers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.fromFour (k r : ℕ) (hk : 7 ≤ k) (odd : k % 2 = 1) (hr : 3 ≤ r) :
+  Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) 4 (4 * r + 1)
+'Sect210.fromFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.realize {V : Type} {A : Set (Research209.P V)} {d : ℕ} {U : Type} {F₀ : Set (Research209.P U)}
+  (x : U → Research209.P V) (hx : ∀ (i : U), Research209.Column.Low (x i))
+  (source : ∀ p ∈ F₀, Dv A d ((MvPolynomial.aeval x) p)) {p : Research209.P U} (h : Dv F₀ d p) :
+  Dv A d ((MvPolynomial.aeval x) p)
+'Sect210.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.pinnedIff {d n : ℕ} (G : SimpleGraph (Fin (n + 1))) (hd : 3 ≤ d) :
+  PEqualNP.ProofComplexity.PC3Refutable (⇑(MvPolynomial.aeval (pin n)) '' PEqualNP.ProofComplexity.color3System G) d ↔
+    PEqualNP.ProofComplexity.PC3Refutable (PEqualNP.ProofComplexity.color3System G) d
+'Sect210.pinnedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.nineFromCentered (high : PEqualNP.ProofComplexity.PC3Refutable pinned95 6) :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 5)) 6
+'Sect210.nineFromCentered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.threshold
+  (prior :
+    ¬PEqualNP.ProofComplexity.PC3Refutable
+        (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 4)) 5)
+  (short : PEqualNP.ProofComplexity.PC3Refutable pinned95 6) (long : Certificate pinned115 6) :
+  Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski 9 5)) 5 6 ∧
+    ∀ (k : ℕ),
+      11 ≤ k →
+        k % 2 = 1 → Barrier (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k 5)) 6 7
+'Sect210.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.heightMap (k r s : ℕ) (hk : 3 ≤ k) (hs : 1 ≤ s) (hr : s ≤ r) :
+  ∃ φ,
+    ∀ (u v : Fin (r * k + 1)),
+      (PEqualNP.ProofComplexity.genMycielski k r).Adj u v → (PEqualNP.ProofComplexity.genMycielski k s).Adj (φ u) (φ v)
+'Sect210.heightMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.heightMono (k r s d : ℕ) (hk : 3 ≤ k) (hs : 1 ≤ s) (hr : s ≤ r)
+  (ref :
+    PEqualNP.ProofComplexity.PC3Refutable
+      (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) d) :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k s)) d
+'Sect210.heightMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect210.budgetFormula (r : ℕ) : budget r = 4 * r + 1
+'Sect210.budgetFormula' depends on axioms: [propext, Quot.sound]
+Sect210.recursiveUpper (k r : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) (hr : 1 ≤ r) :
+  PEqualNP.ProofComplexity.PC3Refutable
+    (PEqualNP.ProofComplexity.color3System (PEqualNP.ProofComplexity.genMycielski k r)) (budget r)
+'Sect210.recursiveUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.condition {V : Type} {A : Set (P V)} {d b t : ℕ} {w q : P V} {S : List (P V)} (s : Signs A d S)
+  (blk : Block A d w S t) (size : 2 * t < b) (a : totalDegree w + b ≤ d) (nq : ¬Dv A d q) :
+  ∃ L e, Kills A d L ∧ L q ≠ 0 ∧ Pure L w S b e
+'Sect211.condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.witness {V : Type} {A : Set (P V)} {d : ℕ} {p : P V} {S : List (P V)} (s : Signs A d S) {j : ℕ}
+  (pa : Pair S j p) (len : S.length = 2 * j + 1) (sum0 : el S 1 = 0) (bd : j + 2 ≤ d) : Dv A d p
+'Sect211.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.stripUpper {V : Type} {A : Set (P V)} {k r : ℕ} {a : ℕ → P V} {g g' : ℕ → Groups V}
+  (m : Strip A (r + 2) k r a g g') (ok : k % 2 = 1) : Dv A (r + 2) 1
+'Sect211.stripUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.allLayers (k r : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) (hr : 1 ≤ r) :
+  PC3Refutable (color3System (genMycielski k r)) (r + 2)
+'Sect211.allLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.thirteenSix : PC3Refutable (color3System (genMycielski 13 6)) 8
+'Sect211.thirteenSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.noMoment (k r : ℕ) (hk : 3 ≤ k) (odd : k % 2 = 1) (hr : 1 ≤ r) (T : Test (Fin (r * k + 1)))
+  (kill : Kills (color3System (genMycielski k r)) (r + 2) T) : T 1 = 0
+'Sect211.noMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.detect_iff {V : Type} (A : Set (P V)) (d : ℕ) :
+  ¬PC3Refutable A d ↔ ∃ L p, Kills A d L ∧ totalDegree p ≤ d ∧ L p ≠ 0
+'Sect211.detect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.compress {n : ℕ} {t : ℤ} {f : B} (p : Fil n t f) (q : Fil n (t + 1) (h n * f)) (bd : t < ↑n) :
+  ∃ g, Fil n (t - 1) g ∧ h n * f = h n * g
+'Ring211.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.invariant {n : ℕ} {V : Type} {A : Set (P V)} {z : V → B} {p : P V} (pos : 1 ≤ n) (low : ∀ (i : V), Act n (z i))
+  (ax : ∀ p ∈ A, image z p = 0 ∨ image z p = h n) (v : Dv A (n + 1) p) : ∃ f, Fil n (↑n - 1) f ∧ image z p = h n * f
+'Ring211.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.critical (n : ℕ) (pos : 1 ≤ n) :
+  totalDegree (witness n) ≤ n ∧ ¬Dv (sys n) (n + 1) (witness n) ∧ Dv (sys n) (n + 2) (witness n)
+'Ring211.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.cycleSplit (n : ℕ) (pos : 1 ≤ n) : Split n (n + 1)
+'Ring211.cycleSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.everyOrder (d : ℕ) (pos : 2 ≤ d) : Split (d - 1) d
+'Ring211.everyOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ring211.C13 : ¬Dv (sys 6) 7 (witness 6) ∧ Dv (sys 6) 8 (witness 6) ∧ Split 6 7
+'Ring211.C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.descend {V : Type} {A : Set (P V)} {d : ℕ} {w p : P V} {S : List (P V)} {j m : ℕ} (s : Signs A d S)
+  (pa : Pair S j p) (len : S.length = 2 * j + m) (zrow : Dv A d (w * el S 1)) (bd : totalDegree w + j + 2 ≤ d)
+  (nz : ↑m ≠ 0) (blk : Block A d w S (j + 1)) : Dv A d (w * p)
+'Sect211.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.sixCriterion {V : Type} {A : Set (P V)} {k : ℕ} {a : ℕ → P V} {g g' : ℕ → Groups V} (st : Strip A 7 k 6 a g g')
+  (ok : k % 2 = 1) : PC3Refutable A 7 ↔ ∀ (i : ℕ), Block A 7 1 (cycle a g i) 5
+'Sect211.sixCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.sixDual {V : Type} {A : Set (P V)} {k : ℕ} {a : ℕ → P V} {g g' : ℕ → Groups V} (st : Strip A 7 k 6 a g g')
+  (ok : k % 2 = 1) : ¬PC3Refutable A 7 ↔ ∃ i p L, Pair (cycle a g i) 5 p ∧ Kills A 7 L ∧ L p = 1
+'Sect211.sixDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect211.target (k : ℕ) (hk : 3 ≤ k) (ok : k % 2 = 1) :
+  have A := color3System (genMycielski k 6);
+  ∃ a g g', Strip A 7 k 6 a g g' ∧ (¬PC3Refutable A 7 ↔ ∃ i p L, Pair (cycle a g i) 5 p ∧ Kills A 7 L ∧ L p = 1)
+'Sect211.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.sweepIff {V : Type} (F : Set (P V)) (d : ℕ) :
+  (∀ (L : Test V), Kills F d L → ∃ T, Kills F (d + 1) T ∧ ∀ (p : P V), totalDegree p ≤ d → T p = L p) ↔ FlatStep F d
+'Sect212.sweepIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.diagonalFlat (r : ℕ) (hr : 1 ≤ r) (h : FlatStep (color3System (genMycielski (2 * r + 1) r)) r)
+  (n : ¬PC3Refutable (color3System (genMycielski (2 * r + 1) r)) r) :
+  ¬PC3Refutable (color3System (genMycielski (2 * r + 1) r)) (r + 1) ∧
+    PC3Refutable (color3System (genMycielski (2 * r + 1) r)) (r + 2)
+'Sect212.diagonalFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.filteredExtension {V : Type} {F : Set (P V)} {d D : ℕ} {W : Submodule K (P V)} (h : FilterRows F D W)
+  (lt : d < D) {L : Test V} (l : Kills F d L) : ∃ T, Kills F D T ∧ ∀ (p : P V), totalDegree p ≤ d → T p = L p
+'Sect212.filteredExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.filteredDual {V : Type} {F : Set (P V)} {D : ℕ} {W : Submodule K (P V)} (h : FilterRows F D W) {L : Test V}
+  (l : ∀ q ∈ W, L q = 0) : Kills F D L
+'Sect212.filteredDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.oddCoeff {m : ℕ} (u : K) (ne : u ≠ 0) (odd : m % 2 = 1) (np : ∀ (n : ℕ), m ≠ 3 ^ n) :
+  ∃ i, i % 2 = 1 ∧ 3 * i ≤ m ∧ el (List.replicate m u) i ≠ 0
+'Sect212.oddCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.dropExceptPower {V : Type} {A : Set (P V)} {d b j m : ℕ} {w p : P V} {S : List (P V)} (s : Signs A d S)
+  (pa : Pair S j p) (len : S.length = 2 * j + m) (od : OddRows A d w S (j + b)) (bd : totalDegree w + (j + b) ≤ d)
+  (bl : Block A d w S (j + 1)) (bt : 3 ≤ b) (odd : m % 2 = 1) (cost : m ≤ 3 * b) (np : ∀ (n : ℕ), m ≠ 3 ^ n) :
+  Dv A d (w * p)
+'Sect212.dropExceptPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.powerCriterion {V : Type} {A : Set (P V)} {j k r : ℕ} {a : ℕ → P V} {g g' : ℕ → Groups V}
+  (st : Strip A (r + 1) k r a g g') (ok : k % 2 = 1) (hr : 2 ≤ r) (gj : Sect212.Gap r j) :
+  PC3Refutable A (r + 1) ↔ ∀ (i : ℕ), Block A (r + 1) 1 (cycle a g i) j
+'Sect212.powerCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.gapExists (r : ℕ) (h : 2 ≤ r) : ∃ j, Sect212.Gap r j
+'Sect212.gapExists' depends on axioms: [propext, Quot.sound]
+Sect212.allTargets (k r : ℕ) (hk : 3 ≤ k) (ok : k % 2 = 1) (hr : 2 ≤ r) :
+  let V := Fin (r * k + 1);
+  have A := color3System (genMycielski k r);
+  ∃ j a g g',
+    Sect212.Gap r j ∧
+      Strip A (r + 1) k r a g g' ∧
+        (¬PC3Refutable A (r + 1) ↔ ∃ i p L, Pair (cycle a g i) j p ∧ Kills A (r + 1) L ∧ L p = 1)
+'Sect212.allTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.boundaryZero {I : Type} [DecidableEq I] {U : Finset I} {d k : ℕ} {f : Finset I → K} (p : Sect212.Mass U k d f)
+  (size : #U = k + d) (bd : d ≤ k) (z : ∀ B ⊆ U, #B = d → Sect212.revMass f B = 0) (A : Finset I) :
+  A ⊆ U → #A ≤ d → f A = 0
+'Sect212.boundaryZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.boundaryRepr {I : Type} [DecidableEq I] {U : Finset I} {d k : ℕ} {f : Finset I → K} (p : Sect212.Mass U k d f)
+  (size : #U = k + d) (bd : d ≤ k) (A : Finset I) : A ⊆ U → #A ≤ d → f A = Sect212.model U k f A
+'Sect212.boundaryRepr' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.extendMass {I : Type} [DecidableEq I] {U : Finset I} {d k : ℕ} {f : Finset I → K} (p : Sect212.Mass U k d f)
+  (size : 2 * d + 1 ≤ #U) (bk : #U ≤ k) : ∃ g, Sect212.Mass U k (d + 1) g ∧ ∀ A ⊆ U, #A ≤ d → g A = f A
+'Sect212.extendMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.massLift {I : Type} [DecidableEq I] {U : Finset I} {d k s : ℕ} {f : Finset I → K} (p : Sect212.Mass U k s f)
+  (le : s ≤ d) (bd : 2 * d ≤ #U + 1) (bk : #U ≤ k) : ∃ g, Sect212.Mass U k d g ∧ ∀ A ⊆ U, #A ≤ s → g A = f A
+'Sect212.massLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.massShift {I : Type} [DecidableEq I] {U : Finset I} {x : I} {d k : ℕ} {f : Finset I → K}
+  (p : Sect212.Mass U k (d + 1) f) (mem : x ∈ U) (bk : #U ≤ k) : Sect212.Mass U k d (Sect212.shift f x)
+'Sect212.massShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.momentOdd {I : Type} [DecidableEq I] {d k n : ℕ} {f : Finset I → K} (l : List I) (hl : l.Nodup)
+  (m : Sect212.Mass l.toFinset k d f) (bal : l.length + 3 ^ n = k + k) (bound : d < 3 ^ n) (len : d ≤ l.length) (i : ℕ)
+  (hi : i ≤ d) (odd : i % 2 = 1) : (Sect212.moment f) (el (List.map (fun x => x + 1) (List.map X l)) i) = 0
+'Sect212.momentOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.augmentedSound {I : Type} [DecidableEq I] {d k n : ℕ} {f : Finset I → K} [Fintype I] (l : List I) (hl : l.Nodup)
+  (full : l.toFinset = univ) (bal : l.length + 3 ^ n = k + k) (bound : d + 1 < 3 ^ n) (bk : l.length ≤ k)
+  (sz : 2 * (d + 1) ≤ l.length + 1) {p : P I} (hp : Dv (Sect212.aug l (d + 1)) (d + 1) p)
+  (m : Sect212.Mass univ k (d + 1) f) : (Sect212.moment f) ((aeval Sect212.trX) p) = 0
+'Sect212.augmentedSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.seed {I : Type} [DecidableEq I] {k j : ℕ} {S : List (P I)} {p : P I} (pa : Pair S j p) (l : List I)
+  (hl : l.Nodup) (seq : List.map X l = S) (room : 2 * j + 1 ≤ l.length) (bk : l.length ≤ k) :
+  ∃ f,
+    Sect212.Mass l.toFinset k j f ∧
+      f ∅ = 1 ∧
+        ∀ (h : Sect212.Tab I), (∀ A ⊆ l.toFinset, #A ≤ j → h A = f A) → (Sect212.moment h) ((aeval Sect212.trX) p) = 1
+'Sect212.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.augmentedDual {I : Type} [DecidableEq I] {d : ℕ} [Fintype I] (l : List I) (hl : l.Nodup)
+  (full : l.toFinset = univ) {r j : ℕ} {p : P I} (len : l.length = 2 * r + 1) (dj : j ≤ d + 1) (bd : d ≤ r)
+  (pa : Pair (List.map X l) j p) : ∃ L, Kills (Sect212.aug l (d + 1)) (d + 1) L ∧ L 1 = 1 ∧ L p = 1
+'Sect212.augmentedDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.augmentedLower {I : Type} [DecidableEq I] {d : ℕ} [Fintype I] (l : List I) (hl : l.Nodup)
+  (full : l.toFinset = univ) {r j : ℕ} {p : P I} (len : l.length = 2 * r + 1) (dj : j ≤ d + 1) (bd : d ≤ r)
+  (pa : Pair (List.map X l) j p) : ¬PC3Refutable (Sect212.aug l (d + 1)) (d + 1) ∧ ¬Dv (Sect212.aug l (d + 1)) (d + 1) p
+'Sect212.augmentedLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.fullPairUpper {I : Type} [DecidableEq I] (l : List I) {r : ℕ} {p : P I} (len : l.length = 2 * r + 1)
+  (pa : Pair (List.map X l) r p) : Dv (Sect212.aug l (r + 1)) (r + 2) p
+'Sect212.fullPairUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.augmentedJump {I : Type} [DecidableEq I] [Fintype I] (l : List I) (hl : l.Nodup) (full : l.toFinset = univ)
+  {r : ℕ} {p : P I} (len : l.length = 2 * r + 1) (pa : Pair (List.map X l) r p) :
+  ∃ L,
+    Kills (Sect212.aug l (r + 1)) (r + 1) L ∧
+      L 1 = 1 ∧
+        L p = 1 ∧
+          Dv (Sect212.aug l (r + 1)) (r + 2) p ∧
+            ¬∃ T, Kills (Sect212.aug l (r + 1)) (r + 2) T ∧ ∀ (q : P I), totalDegree q ≤ r → T q = L q
+'Sect212.augmentedJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.gapUnique {r j t : ℕ} (h : Gap r j) (v : Gap r t) : j = t
+'Sect212.gapUnique' depends on axioms: [propext, Quot.sound]
+Sect212.nextGap {r j : ℕ} (h : Gap r j) :
+  have q := 2 * r + 1 - 2 * j;
+  have b := 2 * (r + 1) + 1 - 2 * ((r + 1) / 2);
+  Gap (r + 1) (if b < 3 * q then j + 1 else j + 1 - q)
+'Sect212.nextGap' depends on axioms: [propext, Quot.sound]
+Sect212.sevenGap : Gap 7 3
+'Sect212.sevenGap' depends on axioms: [propext, Quot.sound]
+Sect212.cutObstruction {V J : Type} [Fintype J] [DecidableEq J] {F : Set (P V)} {D : ℕ} (z : J → P V)
+  (edges : ∀ (i : J), Low (z i) ∧ Dv F D (H (z i))) (L : J → Test V) (valid : Kills F D (∑ i, L i)) (p : P V)
+  (bd : totalDegree p + 2 ≤ D) (cut : ∀ (i j : J), (L i) (p * H (z j)) = if i = j then -(L i) p else 0) (j : J) :
+  (L j) p = 0
+'Sect212.cutObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.thirteenFlat (h : FlatStep (color3System (genMycielski 13 6)) 6)
+  (n : ¬PC3Refutable (color3System (genMycielski 13 6)) 6) :
+  ¬PC3Refutable (color3System (genMycielski 13 6)) 7 ∧ PC3Refutable (color3System (genMycielski 13 6)) 8
+'Sect212.thirteenFlat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.splitDerivation {V : Type} {F : Set (P V)} {d : ℕ} {p : P V} (f : SplitInput F) (o : d % 2 = 1)
+  (h : Dv F (d + 2) p) : ∃ e u, EvenLine F d e ∧ OddLine F d u ∧ p = e + u
+'Sect212.splitDerivation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.oddIff {V : Type} {F : Set (P V)} {d : ℕ} {p : P V} (f : SplitInput F) (o : d % 2 = 1) (a : Par p 1) :
+  Dv F (d + 2) p ↔ OddLine F d p
+'Sect212.oddIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.sevenOdd {V : Type} {p : P V} {G : SimpleGraph V} (a : Par p 1) :
+  Dv (color3System G) 7 p ↔ OddLine (color3System G) 5 p
+'Sect212.sevenOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sect212.refuteIff {V : Type} {F : Set (P V)} {d : ℕ} (f : SplitInput F) (o : d % 2 = 1) (v : V) :
+  PC3Refutable F (d + 2) ↔ EvenLine F d 1
+'Sect212.refuteIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MycielskiPaper.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MycielskiPaper.sixRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Section208.exactDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect210.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect211.allLayers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect212.allTargets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect212.augmentedJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect212.filteredExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sect212.sevenOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASSED pc 141 axiom queries

@@ -1,0 +1,9 @@
+78 field, 13 apex, 143 remaining edge equations reduce to zero.
+degree 1 audit rank 0/0
+degree 2 audit rank 156/156
+degree 3 audit rank 230/230
+degree 4 audit rank 427/427
+degree 5 audit rank 1975/1975
+degree 6 audit rank 10455/10455
+Rules 13243. All 201588 eligible S-pairs reduced to zero (133648 coprime). Above degree 6: 87480315. Total pairs 87681903.
+Reductions 163207823; nonconstant leading monomials only. GM(13,6): degree 6 excluded. All orders through 6 consistent for the centered system.

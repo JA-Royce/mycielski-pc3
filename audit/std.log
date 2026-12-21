@@ -1,0 +1,59 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+SOURCE std 12 d24694ebbfaa951c5bba64da1c00767d9ad4d9a4566a70402481fe5b97d1253d
+'ColorPair207.projected_CNF_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorPair207.pairwise_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorPair207.no_joint_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColorPair207.vertex_pair_profiles' depends on axioms: [propext]
+'ColorPair207.finite_no_three_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+ColorPair207.pairwise_counterexample :
+  (¬∃ f, ColorPair207.ProperFinite f) ∧
+    (∀ (p : ColorPair207.Outcome), p ∈ ColorPair207.outcomes → ColorPair207.goodPair p = true) ∧
+      (List.map Prod.fst ColorPair207.outcomes).Perm (List.map Prod.snd ColorPair207.outcomes) ∧
+        ColorPair207.outcomes.length = 30 ∧
+          ∀ (v : Fin 11), ColorPair207.frequency (↑v) Prod.fst = 10 ∧ ColorPair207.frequency (↑v) Prod.snd = 10
+'Residual208.cover' depends on axioms: [propext, Quot.sound]
+'Residual208.peak_bound' depends on axioms: [propext, Quot.sound]
+'Residual208.thin_projection' depends on axioms: [propext, Quot.sound]
+'Residual208.small_core_unsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual208.every_pair_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Residual208.exact_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Residual208.exact_peak :
+  (∀ (xs : List ColorPair207.Outcome) (cap : Nat),
+      (∀ (p : ColorPair207.Outcome), p ∈ xs → ColorPair207.goodPair p = true) →
+        (∀ (e : Nat × Nat), e ∈ ColorPair207.edges → Residual208.count Residual208.defect xs e ≤ cap) →
+          xs.length ≤ 20 * cap) ∧
+    Residual208.table.length = 240 ∧
+      (∀ (p : ColorPair207.Outcome), p ∈ Residual208.table → ColorPair207.goodPair p = true) ∧
+        (List.map Prod.fst Residual208.table).Perm (List.map Prod.snd Residual208.table) ∧
+          (∀ (v : Fin 11),
+              (List.filter (fun p => p.fst.testBit ↑v) Residual208.table).length = 80 ∧
+                (List.filter (fun p => p.snd.testBit ↑v) Residual208.table).length = 80) ∧
+            ∀ (e : Nat × Nat), e ∈ ColorPair207.edges → Residual208.count Residual208.defect Residual208.table e = 12
+Boxes209.unsat771 : ¬∃ s, Boxes209.Sat s Boxes209.cnf771
+Boxes209.unsat214 : ¬∃ s, Boxes209.Sat s Boxes209.cnf214
+Balance209.rateFull (T : List Balance209.Row) (d : Nat)
+  (valid : ∀ (f : Balance209.Row), f ∈ T → Balance209.legal Boxes209.E771 f)
+  (fair : ∀ (i : Nat), i ∈ Boxes209.V771 → 3 * Balance209.count T i = T.length)
+  (maxedge : ∀ (e : Boxes209.Edge), e ∈ Boxes209.E771 → Balance209.faults T (e.fst, e.snd.fst) ≤ d) : T.length ≤ 30 * d
+Balance209.tableFair (i : Nat) : i ∈ Boxes209.V771 → 3 * Balance209.count Balance209.tab i = Balance209.tab.length
+'Boxes209.impossible' depends on axioms: [propext, Quot.sound]
+'Boxes209.identical771' does not depend on any axioms
+'Boxes209.identical214' does not depend on any axioms
+'Boxes209.size771' does not depend on any axioms
+'Boxes209.size214' does not depend on any axioms
+'Boxes209.unsat771' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boxes209.unsat214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance209.localBound' depends on axioms: [propext, Quot.sound]
+'Balance209.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance209.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance209.rateFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance209.symmetric' depends on axioms: [propext, Quot.sound]
+'Balance209.size' depends on axioms: [propext]
+'Balance209.tableLegal' depends on axioms: [propext]
+'Balance209.tableFair' depends on axioms: [propext]
+'Balance209.tableEdge' depends on axioms: [propext]
+'Balance209.tableCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance209.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PASSED std 29 axiom queries

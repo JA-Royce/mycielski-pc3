@@ -1,0 +1,3 @@
+OK 572 vertex-coordinate products, each evaluated at 1. Convention z_i = X_next - X_current.
+OK 10 bottom cycle orbits. All 13 marginals agree.
+{"0101010101202": 1, "0101010102012": 2, "0101010120121": 2, "0101012012012": 2, "0101012101012": 1, "0101020101202": 2, "0101020101212": 1, "0101020120121": 1, "0101201012012": 2, "0101210101212": 2}

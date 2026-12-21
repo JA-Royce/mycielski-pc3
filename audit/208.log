@@ -1,0 +1,38 @@
+L-pcx-751 conjecture e673511b58814f00d308284a3b3807796554cef80aa2f76abcde2d3c659c4ae1 exact type verified
+L-pcx-752 conjecture 21612bd7b82346166ead713c341afbaa9d17385e7410f5eb8194e65febe07d1f exact type verified
+L-pcx-753 conjecture c7f71ead6a76b33b86569c7c06f6e7ae20a6ad67b1a939b75f26cdd3ed6c9514 exact type verified
+L-pcx-756 conjecture 3ddd621fe38b7c5fc39a3391688ccc6beda5c3f07b66d6982dae2e5854462861 exact type verified
+L-pcx-758 conjecture e3523dbebd41f1ec0f6b50bc5049ea5e0b075c01ab9a76463a187a546fc11a20 exact type verified
+L-pcx-761 conjecture 0c7ec1b8d2b7af81ddbf7cb86527188ea1ac5e29ff2f15b6886cf5f72e47a41c exact type verified
+L-pcx-763 conjecture 0a85be4997be8d8096e83206a1a28368230ac314dd62e5d6eddeb6830233316f exact type verified
+PC3 reference definitions SHA-256 verified
+F3, GM(7,3), degree 4: 22 field axioms, 42 edge axioms verified
+9844 distinct pivots; 925 low pivots; 20350 products verified; 1 outside closed span
+GM 7 3 trace 4a0969fe57e1fe738db2a8b3928f086dc5da4fddc77329eda6e69dd2b5e305d4
+rows 10971 linear eliminations 48821 pivot degrees [(0, 1), (1, 1), (2, 47), (3, 767), (4, 4398), (5, 5757)]
+maximum unreduced degree 5, final polynomial 1, verified
+original defects [2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2, 2, 2, 0, 2] sum 30
+odd cycles verified 31 fully expanded 26
+private models checked 5558
+{'k': 5, 'vertices': 11, 'edges': 20, 'mass': 240, 'edge_defects': 12, 'core': 111, 'full': 191, 'explicit': True, 'support': 90, 'private_models': 111}
+{'k': 10001, 'vertices': 20003, 'edges': 40004, 'mass': 2399759952, 'edge_defects': 59988, 'core': 220023, 'full': 380039, 'explicit': False}
+equal DIMACS SHA256 83867e9447db435745b826971d5754d022b9dfcedf3ad75b046534465b362f57
+374 graph maps to GM(9,4), 269280 edge images checked
+1260 multiplication identities checked on a monomial basis and six ordered pins
+indicator partition, all 3 bad edge identities, 432 bag families verified
+shuffled, 3<=k<=17, 2<=r<=8, both encodings {'UNSAT': 112, 'SAT': 98}
+5 2 11 20 191 UNSAT 10 squares in certificate
+7 3 22 42 400 UNSAT 21 squares in certificate
+9 4 37 72 685 UNSAT 36 squares in certificate
+8 3 25 48 457 SAT 0 squares in certificate
+31 12 373 744 7069 UNSAT 372 squares in certificate
+shift(9) 2-core 33 82 771 squares 126 detector UNKNOWN
+VERIFIED
+VERIFIED
+VERIFIED
+VERIFIED
+VERIFIED
+VERIFIED
+37 field axioms and 72 edge axioms in span. Columns 850668. Pivots by degree 0 0 72 2593 45532 522073
+1783289 products verified, 24252536 reductions. No constant pivot. PC3 degree 5 excluded.
+All finite proof and model checks passed.

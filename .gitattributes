@@ -1,0 +1,9 @@
+# Certificates, traces and source files must retain the bytes in SHA256SUMS.
+* -text
+*.pdf binary
+*.bin binary
+*.basis binary
+artifacts/PNP212/checks/six.txt -diff
+artifacts/PNP210/evidence/steps9.txt -diff
+Batches/** linguist-generated=true
+audit/** linguist-generated=true

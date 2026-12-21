@@ -1,0 +1,13 @@
+C13  colors [0, 1, 2, 0, 1, 2, 0, 1, 2, 1, 0, 2, 1]  E1 = 0  E3 = 1
+Matched the archived representatives.
+Stack products 572 reflection orbits 286
+N=13, D = 1 static / C1 / combined 1 1 1
+N=13, D = 2 static / C1 / combined 14 14 14
+N=13, D = 3 static / C1 / combined 92 92 92
+N=13, D = 4 static / C1 / combined 378 378 378
+N=13, D = 5 static / C1 / combined 1093 1093 1093
+N=13, D = 6 static / C1 / combined 2380 2380 2380
+Mass N,k,d,t 13 20 5 6 ranks old,block,new 1093 1287 2380 fiber dimension 429
+N=13, D = 7 static / C1 / combined 4096 4096 4096
+Mass N,k,d,t 13 20 6 7 ranks old,block,new 2380 1716 4096 fiber dimension 0
+GF(3) one-step extension checks passed: 128

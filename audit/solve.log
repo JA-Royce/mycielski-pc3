@@ -1,0 +1,16 @@
+OK SHA-256
+OK archived audits 47
+<temp>/windows 6 table.txt <temp>/six.txt
+solve 2 cumulative rows 6 pivots 0 terms 0 moves 0
+solve 3 cumulative rows 474 pivots 36 terms 0 moves 0
+solve 4 cumulative rows 18882 pivots 5384 terms 10839 moves 2613
+solve 5 cumulative rows 505368 pivots 229583 terms 524521 moves 414837
+solve 6 cumulative rows 10217538 pivots 5532871 terms 18799781 moves 164335498
+nonzero outside windows 2111051
+replay 2 cumulative rows 6 pivots 0 terms 18799781 moves 164335498
+replay 3 cumulative rows 474 pivots 0 terms 18799781 moves 164335498
+replay 4 cumulative rows 18882 pivots 0 terms 18799781 moves 164335498
+replay 5 cumulative rows 505368 pivots 0 terms 18799781 moves 164335498
+replay 6 cumulative rows 10217538 pivots 0 terms 18799781 moves 164335498
+
+PASS rebuilt six.txt matches the certificate byte for byte

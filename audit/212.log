@@ -1,0 +1,50 @@
+OK SHA-256
+OK archived audits 47
+OK sign moments
+python3 -B tables.py 6 <temp>/table.txt
+fold 6 18564
+
+python3 -B check_targets.py
+OK 572 vertex-coordinate products, each evaluated at 1. Convention z_i = X_next - X_current.
+OK 10 bottom cycle orbits. All 13 marginals agree.
+{"0101010101202": 1, "0101010102012": 2, "0101010120121": 2, "0101012012012": 2, "0101012101012": 1, "0101020101202": 2, "0101020101212": 1, "0101020120121": 1, "0101201012012": 2, "0101210101212": 2}
+
+<temp>/check_moments table.txt six.txt
+Unreduced multipliers, 6 edge orbits. Rows 10494360, monomial evaluations 33232140. All residuals zero.
+
+<temp>/dimension deg6.bin
+degree  centered_new  centered_cumulative   with_apex_new   with_apex_cumulative
+0 1 1 1 1
+1 78 79 79 80
+2 2925 3004 3004 3084
+3 70148 73152 73151 76235
+4 1207141 1280293 1280214 1356449
+5 15850965 17131258 17128254 18484703
+6 164855327 181986585 181913433 200398136
+Next line counts avoidance of degree<=6 leaders only, before any degree-7 overlap.
+7 1391121529 1573108114 1571827821 1772225957
+
+<temp>/filter deg6.bin
+1000 rules; pairs 157297, term additions 1101139423
+2000 rules; pairs 181030, term additions 1829264067
+3000 rules; pairs 201588, term additions 3710294188
+4000 rules; pairs 201588, term additions 3710294188
+5000 rules; pairs 201588, term additions 3710294188
+6000 rules; pairs 201588, term additions 3710294188
+7000 rules; pairs 201588, term additions 3710294188
+8000 rules; pairs 201588, term additions 3710294188
+9000 rules; pairs 201588, term additions 3710294188
+10000 rules; pairs 201588, term additions 3710294188
+11000 rules; pairs 201588, term additions 3710294188
+12000 rules; pairs 201588, term additions 3710294188
+13000 rules; pairs 201588, term additions 3710294188
+78 field, 13 apex, 143 remaining edge equations reduce to zero.
+degree 1 audit rank 0/0
+degree 2 audit rank 156/156
+degree 3 audit rank 230/230
+degree 4 audit rank 427/427
+degree 5 audit rank 1975/1975
+degree 6 audit rank 10455/10455
+Rules 13243. All 201588 eligible S-pairs reduced to zero (133648 coprime). Above degree 6: 87480315. Total pairs 87681903.
+Reductions 163207823; nonconstant leading monomials only. GM(13,6): degree 6 excluded. All orders through 6 consistent for the centered system.
+

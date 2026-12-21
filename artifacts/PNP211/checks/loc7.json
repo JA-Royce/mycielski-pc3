@@ -1,0 +1,181 @@
+{
+  "n": 13,
+  "degree": 7,
+  "columns": 5812,
+  "cases": [
+    {
+      "inputs": [
+        1
+      ],
+      "pivot_count": 3368,
+      "pivots_by_degree": [
+        0,
+        1,
+        13,
+        77,
+        274,
+        650,
+        1078,
+        1275
+      ],
+      "refutes": false,
+      "generators": 572,
+      "derived_generators": 0,
+      "residual_rank": 572,
+      "first_survivor_0_based": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        1,
+        3
+      ],
+      "pivot_count": 4096,
+      "pivots_by_degree": [
+        0,
+        1,
+        13,
+        78,
+        286,
+        715,
+        1287,
+        1716
+      ],
+      "refutes": false,
+      "generators": 572,
+      "derived_generators": 0,
+      "residual_rank": 571,
+      "first_survivor_0_based": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        1,
+        3,
+        5
+      ],
+      "pivot_count": 4096,
+      "pivots_by_degree": [
+        0,
+        1,
+        13,
+        78,
+        286,
+        715,
+        1287,
+        1716
+      ],
+      "refutes": false,
+      "generators": 572,
+      "derived_generators": 0,
+      "residual_rank": 571,
+      "first_survivor_0_based": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "inputs": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "pivot_count": 4096,
+      "pivots_by_degree": [
+        0,
+        1,
+        13,
+        78,
+        286,
+        715,
+        1287,
+        1716
+      ],
+      "refutes": false,
+      "generators": 572,
+      "derived_generators": 0,
+      "residual_rank": 571,
+      "first_survivor_0_based": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          8,
+          9
+        ]
+      ]
+    }
+  ]
+}

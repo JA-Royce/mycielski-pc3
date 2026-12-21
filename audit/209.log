@@ -1,0 +1,7 @@
+230 variables, 771 clauses. All 126 square equations consistent.
+Two overlapping chains. 19 vertices, 39 edges, 214 clauses. All 214 private assignments checked.
+Minimum weighted cost 12, active signatures 686 of 16384
+60 rows. Per-vertex counts 20/20/20. Identical full-set marginals. Edge histogram {2: 70, 0: 12}
+100 renamings and clause/literal permutations, four deletion controls and a corrupt certificate checked.
+37 field axioms and 72 edge axioms in span. Columns 850668. Pivots by degree 0 0 72 2593 45532 522073
+1783289 products verified, 24252536 reductions. No constant pivot. PC3 degree 5 excluded.
